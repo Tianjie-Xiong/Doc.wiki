@@ -4,7 +4,7 @@
 
 ## 在VS中添加lib
 
-1.[在VS中添加lib的三种方法](https://blog.csdn.net/itas109/article/details/51200699)
+1.[在VS中添加lib的三种方法](https://blog.csdn.net/xiaohuh421/article/details/7476485)
 
 2.在VS工程中，添加c/c++工程中外部头文件及库的基本步骤：
 
