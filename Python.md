@@ -8,7 +8,11 @@ pip install cx_Oracle
 
 https://pypi.org/project/cx_Oracle/7.0.0/#files
 
-3.windows下python安装连接oracle安装包
+3.Github官方
+
+https://github.com/oracle/python-cx_Oracle
+
+4.windows下python安装连接oracle安装包
 
 [windows下python安装连接oracle安装包](https://blog.csdn.net/a739642134/article/details/78296940)
 
@@ -23,8 +27,6 @@ row = cursor.fetchone()
 print row[3],
 cursor.close()
 con.close()
-
-
 
 1.连接方式，user是oracle用户名，password是密码，SID是oracle配置中的SID，在tnsnames.ora中
 
