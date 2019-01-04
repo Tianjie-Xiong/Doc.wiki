@@ -1,3 +1,7 @@
+## VS项目属性的一些配置项的总结（important）
+
+https://blog.csdn.net/yyhero1/article/details/19272637
+
 ## VS编译程序时报无法加载PDB文件错误解决方案
 
 
