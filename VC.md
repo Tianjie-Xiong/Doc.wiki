@@ -22,10 +22,16 @@ c/c++——>常规——>附加包含目录，仅对当前项目有效
 
 添加工程引用的dll动态库：把引用的dll放到工程的可执行文件所在的目录下。
 
+## fatal error LNK2005: 
+
+https://docs.microsoft.com/en-us/cpp/build/reference/force-force-file-output?view=vs-2017
+
+使用 /FORCE:MULTIPLE 创建输出文件，无论LINK是否为符号找到多个定义。
+
+## fatal error LNK4006: 
+
+在项目->属性->链接器->命令行->附加选项中加 /IGNORE:4006 
+
 ## fatal error LNK1169: 找到一个或多个多重定义的符号
 
-解决方法 
-
-1.在.h里的函数声明前加 inline
-
-2.在项目->属性->链接器->命令行->附加选项中加   /force  
+在项目->属性->链接器->命令行->附加选项中加   /force  
