@@ -22,7 +22,7 @@ Library	User32.lib
         DEVICE_NOTIFY_SERVICE_HANDLE = 0x00000001
         DEVICE_NOTIFY_ALL_INTERFACE_CLASSES = 0x00000004
 
-4.DEV_BROADCAST_HDR
+4.[DEV_BROADCAST_HDR](https://docs.microsoft.com/zh-cn/windows/desktop/api/dbt/ns-dbt-_dev_broadcast_hdr)
 
    dbch_devicetype
 
