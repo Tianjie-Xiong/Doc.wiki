@@ -1,9 +1,15 @@
+# 工具技巧
+
 # 1 [[VS]]
 
-# 2 [[VC]]
+# 2 [[RegisterDeviceNotification]]
 
-# 3 [[.NET]]
+# 编程开发语言
 
-# 4 [[Python]]
+# 1 [[VC]]
 
-# 5 [[Perl]]
+# 2 [[.NET]]
+
+# 3 [[Python]]
+
+# 4 [[Perl]]
