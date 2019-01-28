@@ -10,6 +10,10 @@ https://www.preemptive.com/dotfuscator/pro/userguide/en/index.html
 
 https://blog.csdn.net/keenx/article/details/76889584
 
-### Shelf Life Check
+### 了解Dotfuscator的保护
+
+https://www.preemptive.com/images/stories/Dotfuscator/jp/Understanding%20Protection.html
+
+Shelf Life Check
 
 https://www.preemptive.com/images/stories/Dotfuscator/jp/Shelf_Life2.html
