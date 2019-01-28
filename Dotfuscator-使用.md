@@ -16,4 +16,6 @@ https://www.preemptive.com/images/stories/Dotfuscator/jp/Understanding%20Protect
 
 Shelf Life Check
 
+https://www.preemptive.com/dotfuscator/pro/userguide/en/protection_checks_shelflife.html
+
 https://www.preemptive.com/images/stories/Dotfuscator/jp/Shelf_Life2.html
