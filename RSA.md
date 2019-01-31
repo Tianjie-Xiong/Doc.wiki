@@ -5,3 +5,9 @@ RSA
 [安全不安全002：C#实现RSA算法加密解密](https://blog.csdn.net/yysyangyangyangshan/article/details/80411134)
 
 [C#之RSA加密解密](https://blog.csdn.net/ChaITSimpleLove/article/details/80481987)
+
+应用
+
+[C#中用RSA算法生成公钥和私钥](https://www.cnblogs.com/dream4u/archive/2012/04/21/2461437.html)
+
+[C#实现RSA加密解密](https://www.cnblogs.com/linzheng/archive/2011/02/20/1959123.html)
