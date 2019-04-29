@@ -4,7 +4,7 @@
 
 # 2 [[RegisterDeviceNotification]]
 
-# 3 [[ORACLE]]
+# 3 [[ORACLE/MySQL]]
 
 # 4 [[RSA]]
 
