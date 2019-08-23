@@ -6,6 +6,10 @@ https://www.neowin.net/forum/topic/1234695-iperf-37-windows-build/
 
 https://github.com/esnet/iperf
 
-3.在windows上编译
+3.Windows：安装cygwin教程
+
+https://blog.csdn.net/lvsehaiyang1993/article/details/81027399
+
+4.在windows上编译
 
 https://www.embeddedsystemtesting.com/2014/08/how-to-compile-iperf3-for-windows.html
