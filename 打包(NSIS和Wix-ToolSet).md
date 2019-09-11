@@ -12,4 +12,4 @@
 
 2.[WixToolset快速入门教程](https://blog.csdn.net/catshitone/article/details/77802365)
 
-3.[Wix 安装部署（一）同MSBuild 自动生成打包文件](https://www.cnblogs.com/stoneniqiu/p/3355086.html#4257244)
+3.[随笔分类 - Wix](https://www.cnblogs.com/stoneniqiu/category/522235.html)
