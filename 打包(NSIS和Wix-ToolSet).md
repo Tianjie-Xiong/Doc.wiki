@@ -13,3 +13,5 @@
 2.[WixToolset快速入门教程](https://blog.csdn.net/catshitone/article/details/77802365)
 
 3.[随笔分类 - Wix](https://www.cnblogs.com/stoneniqiu/category/522235.html)
+
+4.https://github.com/DG-Wangtao/WiXPackage/blob/master/README.md
